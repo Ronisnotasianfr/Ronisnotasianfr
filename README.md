@@ -104,45 +104,7 @@ Java program designed to break down monetary values into smaller denominations.
 
 ---
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ronisnotasianfr&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ronisnotasianfr&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ronisnotasianfr&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## 🏆 GitHub Achievements
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Ronisnotasianfr&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10" />
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rohan_Saindane-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ronsain/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Ronisnotasianfr-black?style=flat-square&logo=github)](https://github.com/Ronisnotasianfr)
-
-📩 Always open to interesting research discussions, collaborations, and new projects.
-
----
-
-*"Stay curious. Keep building. Question everything."* 
-
-</div>
 
 
 ## 📊 GitHub Stats
