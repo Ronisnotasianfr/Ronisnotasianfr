@@ -51,56 +51,7 @@
 
 ---
 
-## 🔬 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
-
-### 🧬 ColoGrowth-ML
-
-Machine learning pipeline for predicting colon cancer cell proliferation from gene expression data.
-
-**Focus:** Computational Biology, ML, Statistical Modeling
-
-[View Repository →](https://github.com/Ronisnotasianfr/ColoGrowth-ML)
-
-</td>
-<td width="50%">
-
-### 🌉 JoinTheBridge
-
-Educational-equity platform supporting student applications, resources, and community initiatives.
-
-**Stack:** React, Next.js, TypeScript, Supabase
-
-[View Repository →](https://github.com/JoinTheBridge/JoinTheBridge)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### ♠️ Computational Poker Research
-
-Exploring poker through probability, combinatorics, mathematical modeling, and game theory.
-
-**Focus:** Python, Statistics, Algorithms
-
-</td>
-<td width="50%">
-
-### 💱 ExchangeCurrency
-
-Java program designed to break down monetary values into smaller denominations.
-
-**Language:** Java
-
-[View Repository →](https://github.com/Ronisnotasianfr/ExchangeCurrency)
-
-</td>
-</tr>
-</table>
 
 ---
 
